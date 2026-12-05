@@ -4,6 +4,7 @@ Bundle-License: Universal Permissive License, Version 1.0
 Bundle-Version: ${project.version}
 Import-Package: \
   com.sun.management;resolution:="optional", \
+  org.graalvm.nativeimage.*;graalvm=nativeimage, \
   *
 Export-Package: \
   !NOTICE, \

@@ -9,6 +9,7 @@ Import-Package: \
   com.sun.management;resolution:="optional", \
   java.lang.foreign;resolution:="optional", \
   org.apache.arrow.vector;resolution:="optional", \
+  org.graalvm.nativeimage.*;graalvm=nativeimage, \
   *
 Export-Package: \
   !NOTICE, \

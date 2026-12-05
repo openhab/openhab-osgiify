@@ -10,6 +10,7 @@ Import-Package: \
   jdk.internal.module;resolution:="optional", \
   jdk.internal.reflect;resolution:="optional", \
   org.graalvm.nativebridge;resolution:="optional", \
+  org.graalvm.nativeimage.*;graalvm=nativeimage, \
   sun.reflect;resolution:="optional", \
   *
 Export-Package: \

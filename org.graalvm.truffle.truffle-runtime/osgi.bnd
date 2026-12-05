@@ -5,6 +5,7 @@ Bundle-Version: ${project.version}
 Import-Package: \
   jdk.jfr;resolution:="optional", \
   jdk.vm.ci.*;resolution:="optional", \
+  org.graalvm.nativeimage.*;graalvm=nativeimage, \
   *
 Export-Package: \
   !NOTICE, \

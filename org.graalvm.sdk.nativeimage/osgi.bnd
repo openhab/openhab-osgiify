@@ -2,12 +2,15 @@ Bundle-Description: OSGi-ified version of ${project.name}
 Bundle-Name: ${project.name}
 Bundle-License: Universal Permissive License, Version 1.0
 Bundle-Version: ${project.version}
+# The native image API is only usable inside a native image. The mandatory attribute keeps bundles outside GraalVM
+# from wiring their optional imports to it, which would make Karaf refresh them when a GraalVM add-on is installed.
 Import-Package: \
+  org.graalvm.nativeimage.*;graalvm=nativeimage, \
   org.graalvm.word.*;version=${project.version}, \
   *
 Export-Package: \
   !NOTICE, \
-  *;version=${project.version}
+  *;version=${project.version};graalvm=nativeimage;mandatory:=graalvm
 -includeresource: \
   NOTICE
 

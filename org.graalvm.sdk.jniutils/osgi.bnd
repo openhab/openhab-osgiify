@@ -4,7 +4,7 @@ Bundle-License: Universal Permissive License, Version 1.0
 Bundle-Version: ${project.version}
 Import-Package: \
   org.graalvm.collections.*;version=${project.version}, \
-  org.graalvm.nativeimage.*;version=${project.version}, \
+  org.graalvm.nativeimage.*;version=${project.version};graalvm=nativeimage, \
   *
 Export-Package: \
   !NOTICE, \
